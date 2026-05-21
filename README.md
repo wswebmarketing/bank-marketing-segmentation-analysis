@@ -1,5 +1,9 @@
 # Bank Marketing Segmentation Analysis
 
+## Live Notebook
+
+[https://nbviewer.org/github/wswebmarketing/bank-marketing-segmentation-analysis/blob/main/bank_marketing_segmentation_analysis.ipynb]
+
 ## Customer Conversion Intelligence and Marketing Analytics
 
 Strategic exploratory data analysis focused on understanding customer conversion behavior in banking marketing campaigns.
